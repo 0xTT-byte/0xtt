@@ -4,9 +4,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Omar Fattouh (0xTT) — DevSecOps &amp; Security Engineer building security automation, CI/CD guardrails, Linux/Docker hardening tooling, and detection pipelines.">
+  <meta name="description" content="Omar Mahmoud Fattouh (0xTT) — DevOps &amp; Linux Administrator focused on managing, automating, and securing production infrastructure.">
   <meta name="color-scheme" content="light dark">
-  <title>Omar Fattouh — DevSecOps &amp; Security Engineer</title>
+  <title>Omar Mahmoud Fattouh — DevOps &amp; Linux Administrator</title>
   <style>
     :root {
       color-scheme: light dark;
@@ -195,21 +195,15 @@
 
     .lead {
       margin-block-start: 1.5rem;
-      max-width: 60ch;
-      font-size: 1.0625rem;
+      max-width: 64ch;
+      font-size: 1rem;
       line-height: 1.65;
-    }
-
-    .focus {
-      margin-block-start: 1.25rem;
-      font-family: var(--mono);
-      font-size: 0.8125rem;
-      color: var(--muted);
     }
 
     .links-row {
       display: flex;
       flex-wrap: wrap;
+      align-items: center;
       gap: 0.5rem 1.25rem;
       list-style: none;
       margin: 1.75rem 0 0;
@@ -278,16 +272,11 @@
     .bullets {
       margin: 0.875rem 0 0;
       padding-inline-start: 1.125rem;
-      max-width: 62ch;
+      max-width: 64ch;
     }
 
     .bullets li + li {
       margin-block-start: 0.45rem;
-    }
-
-    .entry-summary {
-      margin-block-start: 0.875rem;
-      max-width: 62ch;
     }
 
     .inline-links {
@@ -312,6 +301,39 @@
 
     .inline-links a:hover {
       text-decoration-color: var(--fg);
+    }
+
+    /* Technical Skills */
+    .skills-grid {
+      margin: 0;
+      border-top: 1px solid var(--border);
+    }
+
+    .skill-row {
+      display: grid;
+      grid-template-columns: minmax(10.5rem, 12rem) 1fr;
+      gap: 0.35rem 1.5rem;
+      padding-block: 0.875rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    @media (max-width: 36rem) {
+      .skill-row {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .skill-row dt {
+      font-family: var(--mono);
+      font-size: 0.8125rem;
+      font-weight: 600;
+      color: var(--fg);
+    }
+
+    .skill-row dd {
+      margin: 0;
+      font-size: 0.9375rem;
+      color: var(--muted);
     }
 
     /* Projects & Writing rows */
@@ -347,12 +369,16 @@
 
     .project-desc {
       margin-block-start: 0.45rem;
-      max-width: 62ch;
+      max-width: 64ch;
       font-size: 0.9375rem;
       color: var(--muted);
     }
 
-    /* Credentials */
+    /* Education & Credentials */
+    .edu-block {
+      margin-block-end: 2rem;
+    }
+
     .cred-list {
       list-style: none;
       margin: 0;
@@ -400,6 +426,12 @@
       flex-wrap: wrap;
       justify-content: space-between;
       gap: 0.5rem 1.5rem;
+    }
+
+    .footer-contact {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem 1.25rem;
     }
 
     footer a {
@@ -453,9 +485,9 @@
       <nav aria-label="Primary">
         <ul class="nav-list">
           <li><a href="#experience">Experience</a></li>
+          <li><a href="#skills">Skills</a></li>
           <li><a href="#projects">Projects</a></li>
-          <li><a href="#credentials">Credentials</a></li>
-          <li><a href="#writing">Writing</a></li>
+          <li><a href="#education">Education</a></li>
         </ul>
       </nav>
     </div>
@@ -463,41 +495,84 @@
 
   <main class="container">
     <section id="about">
-      <h1 id="main-content" tabindex="-1">Omar Fattouh</h1>
-      <p class="role">DevSecOps &amp; Security Engineer · Egypt</p>
+      <h1 id="main-content" tabindex="-1">Omar Mahmoud Fattouh</h1>
+      <p class="role">DevOps &amp; Linux Administrator · Mansoura, Egypt</p>
       <p class="lead">
-        I build security automation, CI/CD guardrails, Linux/Docker hardening tooling, and detection pipelines.
-        Focused on deterministic controls that integrate directly into engineering workflows.
-      </p>
-      <p class="focus">
-        DevSecOps · CI/CD Security · Linux &amp; Container Hardening · Detection Engineering · Python · Docker
+        DevOps &amp; Linux Administrator focused on managing, automating, and securing production infrastructure.
+        Experienced in Linux server administration, CloudLinux, cPanel/WHM, containerized environments, CI/CD pipelines,
+        and Nginx reverse proxy infrastructure. Background in SOC operations and security engineering (SIEM, MITRE ATT&amp;CK)
+        brings a security-focused approach to server hardening, vulnerability assessment, and production reliability.
+        Strong automation focus using Python, Docker, and Infrastructure as Code.
       </p>
       <ul class="links-row" role="list">
         <li><a class="cta" href="https://raw.githubusercontent.com/0xTT-byte/0xtt/main/Omar_Fattouh_Resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a></li>
         <li><a href="https://github.com/0xTT-byte" target="_blank" rel="noopener">GitHub</a></li>
-        <li><a href="https://www.linkedin.com/in/omar-fattouh-a773a83b4/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://www.linkedin.com/in/omar-fattouh" target="_blank" rel="noopener">LinkedIn</a></li>
         <li><a href="https://medium.com/@0xtt-byte" target="_blank" rel="noopener">Medium</a></li>
         <li><a href="https://www.youtube.com/@0xtt-byte" target="_blank" rel="noopener">YouTube</a></li>
         <li><a href="https://tryhackme.com/p/0xTT" target="_blank" rel="noopener">TryHackMe</a></li>
-        <li><a href="https://x.com/0xTT___" target="_blank" rel="noopener">X</a></li>
         <li><a href="mailto:omarfattouh.work@gmail.com">Email</a></li>
+        <li><a href="tel:+201032821212">+20 103 282 1212</a></li>
       </ul>
     </section>
 
     <section id="experience">
-      <h2>Experience</h2>
+      <h2>Professional Experience</h2>
       <ul class="entry-list" role="list">
         <li>
           <div class="entry-head">
-            <h3>Freelance DevSecOps Engineer</h3>
+            <h3>DevOps &amp; Infrastructure Engineer (Full-time)</h3>
+            <span class="meta">Nov 2026 — Present</span>
+          </div>
+          <p class="org">Serv5 · Mansoura, Egypt</p>
+          <ul class="bullets">
+            <li>Manage and administer CloudLinux-based hosting environments, including cPanel/WHM, account provisioning, service configuration, and resource management.</li>
+            <li>Administer Linux servers and VPS infrastructure, handling system maintenance, troubleshooting, access control, and security hardening.</li>
+            <li>Configure and maintain Nginx reverse proxy infrastructure, managing upstream services, routing, and application traffic.</li>
+            <li>Containerize applications using Docker and Docker Compose, standardizing deployment environments across development teams.</li>
+            <li>Build and maintain CI/CD pipelines to automate application builds, testing, and production deployments.</li>
+            <li>Perform server-side security assessments, investigate security findings, identify misconfigurations and vulnerabilities, and implement remediation measures.</li>
+            <li>Support development teams with infrastructure management, deployment workflows, and production troubleshooting.</li>
+          </ul>
+        </li>
+
+        <li>
+          <div class="entry-head">
+            <h3>DevOps &amp; Infrastructure Intern</h3>
+            <span class="meta">Sep 2026 — Nov 2026</span>
+          </div>
+          <p class="org">Serv5 · Mansoura, Egypt</p>
+          <ul class="bullets">
+            <li>Administered cPanel-based hosting infrastructure over a 1.5-month internship, covering account provisioning, service configuration, and environment management.</li>
+            <li>Dockerized applications for multiple development teams, standardizing build and runtime environments across projects.</li>
+            <li>Built CI/CD pipelines so teams could build, test, and deploy through one automated workflow, and onboarded their projects directly.</li>
+          </ul>
+        </li>
+
+        <li>
+          <div class="entry-head">
+            <h3>DevOps &amp; Infrastructure Intern</h3>
+            <span class="meta">Jun 2026 — Sep 2026</span>
+          </div>
+          <p class="org">Nibrasai · Remote (Egypt)</p>
+          <ul class="bullets">
+            <li>Owned the full DevOps and infrastructure build over a 2-month engagement on raw, unmanaged VPS servers with no control panel or managed tooling.</li>
+            <li>Hardened servers manually end-to-end (access control, firewalling, service isolation), applying and verifying every baseline control by hand.</li>
+            <li>Dockerized applications for multiple teams and built the CI/CD pipelines they used to build and deploy their services.</li>
+          </ul>
+        </li>
+
+        <li>
+          <div class="entry-head">
+            <h3>Freelance DevOps &amp; Infrastructure Engineer</h3>
             <span class="meta">Jan 2026 — Present</span>
           </div>
           <p class="org">Limatrix · Remote (Egypt)</p>
           <ul class="bullets">
-            <li>Hardening Linux VPS infrastructure with least-privilege access controls, firewalling, and isolated Docker Compose deployments.</li>
-            <li>Building CI/CD and workflow automation pipelines (n8n, Docker) to eliminate manual operations across production services.</li>
-            <li>Developing internal Flask/MySQL dashboards for service observability, operational tracking, and automated reporting.</li>
-            <li>Integrating external APIs and AI services with explicit retries, fallbacks, and fault-tolerant error handling.</li>
+            <li>Engineered secure CI/CD pipelines for 3+ production clients, integrating automated security scanning and container hardening into every release.</li>
+            <li>Designed Docker Compose production infrastructure with strong isolation, cutting deployment time 40% with zero-downtime releases.</li>
+            <li>Hardened Linux VPS infrastructure end-to-end (access control, firewalling, service isolation); built security dashboards tracking 15+ metrics, reducing incident detection time 30%.</li>
+            <li>Integrated AI-driven APIs with fault-tolerant design (fallbacks, retries), sustaining 99.9% uptime across 10K+ daily requests.</li>
           </ul>
         </li>
 
@@ -506,12 +581,12 @@
             <h3>SOC Analyst Intern</h3>
             <span class="meta">Aug 2025 — Sep 2025</span>
           </div>
-          <p class="org">EncryptEdge Labs · London, UK (Remote)</p>
-          <p class="entry-summary">
-            Completed an 8-week SOC operations program covering SIEM log analysis (ELK Stack, Wazuh), alert triage,
-            vulnerability scanning, compliance reporting, and threat intelligence enrichment. Delivered a capstone
-            project focused on end-to-end incident response and threat detection.
-          </p>
+          <p class="org">EncryptEdge Labs · Remote (UK)</p>
+          <ul class="bullets">
+            <li>Built and maintained a Wazuh + ELK SIEM pipeline processing 10K+ daily logs across 5+ systems.</li>
+            <li>Developed 10+ Sigma rules aligned with MITRE ATT&amp;CK (T1003, T1021), improving detection coverage.</li>
+            <li>Identified 15+ critical vulnerabilities via Nessus, reducing MTTR 30% through remediation workflows.</li>
+          </ul>
           <ul class="inline-links" role="list">
             <li><a href="https://raw.githubusercontent.com/0xTT-byte/0xtt/main/Certificate%20of%20Completion.pdf" target="_blank" rel="noopener">Certificate <span aria-hidden="true">↗</span></a></li>
             <li><a href="https://raw.githubusercontent.com/0xTT-byte/0xtt/main/Letter%20of%20Experience.pdf" target="_blank" rel="noopener">Letter of Experience <span aria-hidden="true">↗</span></a></li>
@@ -521,8 +596,46 @@
       </ul>
     </section>
 
+    <section id="skills">
+      <h2>Technical Skills</h2>
+      <dl class="skills-grid">
+        <div class="skill-row">
+          <dt>Operating Systems</dt>
+          <dd>Linux (RHEL, CloudLinux, Debian, Ubuntu), Linux System Administration, SSH, Bash, Systemd, Package Management</dd>
+        </div>
+        <div class="skill-row">
+          <dt>Cloud &amp; Infrastructure</dt>
+          <dd>AWS EC2, OVHcloud, Hetzner, VPS Administration, Infrastructure as Code, Cloud Security, Server Provisioning, Infrastructure Hardening</dd>
+        </div>
+        <div class="skill-row">
+          <dt>Hosting &amp; Networking</dt>
+          <dd>cPanel/WHM, Apache, Nginx, Reverse Proxy, DNS, TCP/IP, HTTP/HTTPS, TLS/SSL, Firewall Management (iptables, nftables), WireGuard</dd>
+        </div>
+        <div class="skill-row">
+          <dt>Containers &amp; Orchestration</dt>
+          <dd>Docker, Docker Compose, Dockerfiles, Container Networking, Container Isolation, Kubernetes, RBAC, CIS Benchmarks, Falco</dd>
+        </div>
+        <div class="skill-row">
+          <dt>CI/CD &amp; Automation</dt>
+          <dd>GitHub Actions, Pipeline Security, Automated Testing, Deployment Automation, n8n, Python Scripting, Infrastructure Automation</dd>
+        </div>
+        <div class="skill-row">
+          <dt>Application Security</dt>
+          <dd>Secure SDLC, OWASP Top 10, SAST/DAST, Dependency Scanning, Secret Detection, API Security, Vulnerability Assessment, Security Hardening, Nessus</dd>
+        </div>
+        <div class="skill-row">
+          <dt>Detection &amp; Monitoring</dt>
+          <dd>Wazuh, ELK Stack, Sigma Rules, YARA, MITRE ATT&amp;CK, Log Analysis, Threat Hunting, Incident Response, Security Monitoring</dd>
+        </div>
+        <div class="skill-row">
+          <dt>Programming &amp; Databases</dt>
+          <dd>Python, Go, Bash, PowerShell, C++, PHP, SQL, MariaDB, REST APIs</dd>
+        </div>
+      </dl>
+    </section>
+
     <section id="projects">
-      <h2>Selected Projects</h2>
+      <h2>Projects</h2>
       <ul class="row-list" role="list">
         <li>
           <div class="project-head">
@@ -530,83 +643,95 @@
             <span class="meta">Python · Linux · Docker · SSH</span>
           </div>
           <p class="project-desc">
-            Agentless Linux and Docker security auditor. Streams a read-only POSIX collector over SSH, evaluates rules
-            against a YAML baseline with SQLite drift tracking, correlates attack chains, and supports optional
-            air-gapped AI triage.
+            Agentless Linux and Docker security auditor with deterministic YAML baseline diffing, SQLite drift
+            tracking, attack-chain correlation, and optional air-gapped AI triage.
           </p>
         </li>
 
         <li>
           <div class="project-head">
-            <h3><a class="project-link" href="https://github.com/0xTT-byte/Secrets_Scanner_Pipeline" target="_blank" rel="noopener">Secrets_Scanner_Pipeline <span aria-hidden="true">↗</span></a></h3>
+            <h3>Kubernetes Security Hardening Lab</h3>
+            <span class="meta">Kubernetes · CIS · RBAC · Falco</span>
+          </div>
+          <p class="project-desc">
+            Applying CIS benchmarks and auditing RBAC misconfigurations; deploying Falco for runtime threat detection
+            across a local cluster.
+          </p>
+        </li>
+
+        <li>
+          <div class="project-head">
+            <h3><a class="project-link" href="https://github.com/0xTT-byte/Secrets_Scanner_Pipeline" target="_blank" rel="noopener">Secret Scanner (CI/CD Security Tool) <span aria-hidden="true">↗</span></a></h3>
             <span class="meta">Python · gitleaks · GitHub Actions</span>
           </div>
           <p class="project-desc">
-            Multi-layered secret detection using gitleaks across local pre-commit hooks and GitHub Actions CI, mapped
-            to MITRE ATT&amp;CK credential exposure techniques with structured incident logging.
-          </p>
-        </li>
-
-        <li>
-          <div class="project-head">
-            <h3><a class="project-link" href="https://github.com/0xTT-byte/threat-intel-triage" target="_blank" rel="noopener">threat-intel-triage <span aria-hidden="true">↗</span></a></h3>
-            <span class="meta">Python · VirusTotal · OTX</span>
-          </div>
-          <p class="project-desc">
-            CLI for parallel IOC triage across IPs, domains, and file hashes using VirusTotal v3 and AlienVault OTX
-            with combined verdict scoring and UTC-timestamped case logs.
-          </p>
-        </li>
-
-        <li>
-          <div class="project-head">
-            <h3><a class="project-link" href="https://github.com/0xTT-byte/nexastore-erp" target="_blank" rel="noopener">nexastore-erp <span aria-hidden="true">↗</span></a></h3>
-            <span class="meta">Docker · Nginx · Prometheus · MinIO</span>
-          </div>
-          <p class="project-desc">
-            Hardened ERPNext deployment with Nginx TLS 1.2/1.3, login rate limiting, role-based access control,
-            network-isolated containers, automated MinIO backups, and Prometheus/Grafana monitoring.
-          </p>
-        </li>
-
-        <li>
-          <div class="project-head">
-            <h3><a class="project-link" href="https://github.com/0xTT-byte/elk-sigma-detection-lab" target="_blank" rel="noopener">elk-sigma-detection-lab <span aria-hidden="true">↗</span></a></h3>
-            <span class="meta">ELK Stack · Filebeat · Sigma</span>
-          </div>
-          <p class="project-desc">
-            Detection-as-code lab using Filebeat, Elasticsearch, and Kibana with Sigma rules compiled to Lucene
-            queries to detect simulated Linux credential access (MITRE ATT&amp;CK T1003).
-          </p>
-        </li>
-
-        <li>
-          <div class="project-head">
-            <h3><a class="project-link" href="https://github.com/0xTT-byte/securetaskflow" target="_blank" rel="noopener">securetaskflow <span aria-hidden="true">↗</span></a></h3>
-            <span class="meta">FastAPI · Celery · Jenkins · GitHub Actions</span>
-          </div>
-          <p class="project-desc">
-            FastAPI and Celery service running parallel Jenkins and GitHub Actions CI/CD pipelines with mirrored
-            build, pytest, Ruff lint, and GHCR publish stages.
+            Python entropy and regex detection engine integrated into pre-commit hooks and CI/CD pipelines; prevented
+            50+ credential leaks via pre-commit enforcement.
           </p>
         </li>
 
         <li>
           <div class="project-head">
             <h3>Aviation Email Classification System</h3>
-            <span class="meta">n8n · Flask · MySQL · Docker</span>
+            <span class="meta">Production · Nesma Airlines · Docker · n8n · Flask</span>
           </div>
           <p class="project-desc">
-            Production workflow for Nesma Airlines' Chief Pilot Office classifying incoming operational email across
-            17 departments on a hardened Hetzner VPS, backed by a Flask/MySQL dashboard and daily Telegram summaries.
+            LLM-based classification for 500+ emails/day across 17 departments; Docker, n8n, Gemini, and Flask
+            pipeline running in production with zero manual triage.
+          </p>
+        </li>
+
+        <li>
+          <div class="project-head">
+            <h3><a class="project-link" href="https://github.com/0xTT-byte/elk-sigma-detection-lab" target="_blank" rel="noopener">ELK Detection Lab <span aria-hidden="true">↗</span></a></h3>
+            <span class="meta">ELK Stack · Wazuh · Sigma · MITRE T1003</span>
+          </div>
+          <p class="project-desc">
+            Dockerized ELK and Wazuh stack simulating Linux credential access (MITRE T1003); Sigma rules compiled to
+            Lucene queries with confirmed detection firing.
+          </p>
+        </li>
+
+        <li>
+          <div class="project-head">
+            <h3>Shellcode Detector</h3>
+            <span class="meta">Python · YARA · Malware Analysis</span>
+          </div>
+          <p class="project-desc">
+            Static and behavioral analysis tool targeting shellcode patterns: API hashing, process injection, and
+            AMSI/ETW patching indicators.
+          </p>
+        </li>
+
+        <li>
+          <div class="project-head">
+            <h3><a class="project-link" href="https://github.com/0xTT-byte/Malware-Analysis-Reports" target="_blank" rel="noopener">Malware Analysis Reports <span aria-hidden="true">↗</span></a></h3>
+            <span class="meta">Static &amp; Dynamic Analysis · IOCs · YARA</span>
+          </div>
+          <p class="project-desc">
+            Published writeups on real-world samples (Agent Tesla, RedLine Stealer) covering static and dynamic
+            analysis, IOCs, and YARA signatures.
           </p>
         </li>
       </ul>
     </section>
 
-    <section id="credentials">
-      <h2>Credentials &amp; Training</h2>
+    <section id="education">
+      <h2>Education, Certifications &amp; Languages</h2>
+
+      <div class="edu-block">
+        <div class="entry-head">
+          <h3>Misr Higher Institute for Engineering and Technology</h3>
+          <span class="meta">Expected June 2027</span>
+        </div>
+        <p class="org">B.Sc. Information Systems, Network Security Track · Mansoura, Egypt</p>
+      </div>
+
       <ul class="cred-list" role="list">
+        <li>
+          <span class="cred-name">Certifications</span>
+          <span class="meta">CompTIA Security+ · eJPTv1 · eCIR · CCNA</span>
+        </li>
         <li>
           <a class="cred-name" href="https://raw.githubusercontent.com/0xTT-byte/0xtt/main/Certificate%20of%20Completion.pdf" target="_blank" rel="noopener">Junior SOC Analyst Internship <span aria-hidden="true">↗</span></a>
           <span class="meta">EncryptEdge Labs · 2025</span>
@@ -620,56 +745,8 @@
           <span class="meta">TryHackMe · Top 5%</span>
         </li>
         <li>
-          <span class="cred-name">CCNA — Cisco Certified Network Associate</span>
-          <span class="meta">Cisco · Coursework</span>
-        </li>
-        <li>
-          <span class="cred-name">CompTIA Security+</span>
-          <span class="meta">CompTIA · Coursework</span>
-        </li>
-        <li>
-          <span class="cred-name">eCIR — Certified Incident Responder</span>
-          <span class="meta">eLearnSecurity · Coursework</span>
-        </li>
-        <li>
-          <span class="cred-name">eJPTv1 — Junior Penetration Tester</span>
-          <span class="meta">eLearnSecurity · Coursework</span>
-        </li>
-      </ul>
-    </section>
-
-    <section id="writing">
-      <h2>Writing &amp; Research</h2>
-      <ul class="row-list" role="list">
-        <li>
-          <div class="project-head">
-            <h3><a class="project-link" href="https://github.com/0xTT-byte/Malware-Analysis-Reports/blob/main/README.md" target="_blank" rel="noopener">Agent Tesla — Credential Stealer Analysis <span aria-hidden="true">↗</span></a></h3>
-            <span class="meta">Malware Analysis · GitHub</span>
-          </div>
-          <p class="project-desc">
-            Static and dynamic analysis of .NET executable <code>law.exe</code> covering persistence mechanisms,
-            network observations, IOCs, and detection guidance.
-          </p>
-        </li>
-
-        <li>
-          <div class="project-head">
-            <h3><a class="project-link" href="https://medium.com/@0xtt-byte" target="_blank" rel="noopener">RedLine Stealer — InfoStealer Analysis &amp; Articles <span aria-hidden="true">↗</span></a></h3>
-            <span class="meta">Research · Medium</span>
-          </div>
-          <p class="project-desc">
-            Security engineering writeups, infostealer analysis, C2 detection patterns, and mitigation notes.
-          </p>
-        </li>
-
-        <li>
-          <div class="project-head">
-            <h3><a class="project-link" href="https://www.youtube.com/@0xtt-byte" target="_blank" rel="noopener">Technical Walkthroughs <span aria-hidden="true">↗</span></a></h3>
-            <span class="meta">Video · YouTube</span>
-          </div>
-          <p class="project-desc">
-            Lab walkthroughs, security tooling demos, and detection engineering sessions.
-          </p>
+          <span class="cred-name">Languages</span>
+          <span class="meta">Arabic (Native) · English (B2) · German (B1)</span>
         </li>
       </ul>
     </section>
@@ -677,8 +754,11 @@
 
   <footer>
     <div class="container footer-inner">
-      <span>Omar Fattouh (0xTT)</span>
-      <a href="mailto:omarfattouh.work@gmail.com">omarfattouh.work@gmail.com</a>
+      <span>Omar Mahmoud Fattouh (0xTT)</span>
+      <div class="footer-contact">
+        <a href="mailto:omarfattouh.work@gmail.com">omarfattouh.work@gmail.com</a>
+        <a href="tel:+201032821212">+20 103 282 1212</a>
+      </div>
     </div>
   </footer>
 </body>

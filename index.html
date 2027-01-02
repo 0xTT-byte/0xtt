@@ -374,6 +374,31 @@
       color: var(--muted);
     }
 
+    .store-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-block-start: 1rem;
+    }
+
+    .store-links a {
+      display: inline-flex;
+      align-items: center;
+      min-block-size: 36px;
+      padding: 0.375rem 0.875rem;
+      border: 1px solid var(--border-strong);
+      background: var(--fg);
+      color: var(--bg);
+      font-size: 0.8125rem;
+      font-weight: 500;
+      text-decoration: none;
+    }
+
+    .store-links a:hover {
+      background: var(--bg);
+      color: var(--fg);
+    }
+
     /* Education & Credentials */
     .edu-block {
       margin-block-end: 2rem;
@@ -658,6 +683,10 @@
             AI-powered Islamic learning application, supporting its infrastructure and deployment operations.
             Project delivered with the Serv5 team.
           </p>
+          <div class="store-links" aria-label="Download the app">
+            <a href="https://play.google.com/store/apps/details?id=com.app.islamicappp&amp;hl=ar" target="_blank" rel="noopener">Google Play</a>
+            <a href="https://apps.apple.com/eg/app/discover-islam/id6844071323?l=ar" target="_blank" rel="noopener">App Store</a>
+          </div>
         </li>
 
         <li>
